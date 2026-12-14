@@ -1,0 +1,11 @@
+# Dépendances et build (régénérés automatiquement)
+node_modules/
+dist/
+
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+.env
+.env.*
